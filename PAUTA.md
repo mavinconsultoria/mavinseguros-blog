@@ -82,7 +82,7 @@ Critério (aprovado pelo Vinicius em 2026-11-04): tema só entra com volume de b
 | 2026-11-27 | Seguros em geral | Seguro incêndio no aluguel: quem paga e o que cobre | seguro-incendio-aluguel-quem-paga (novo) | Busca/mês: seguro incêndio aluguel 1.600. Fonte: Lei 8.245/1991 (confirmar artigo). Post mais próximo: seguro-residencial-inquilino-proprietario | publicado |
 | 2026-11-28 | Seguros em geral | Seguro para bicicleta elétrica: o que cobre | seguro-para-bicicleta-eletrica (novo) | Busca/mês: seguro bicicleta elétrica 1.600. Fonte: SUSEP. Post mais próximo: — | publicado |
 | 2026-11-29 | Seguros em geral | Seguro de carga: o que é o RCTR-C e quem precisa | seguro-de-carga-rctr-c (novo) | Busca/mês: seguro de carga 1.300; rctr c 880. Fonte: Lei 11.442/2007 (confirmar artigo); SUSEP. Post mais próximo: seguro-de-frotas-empresas | publicado |
-| 2026-11-30 | Seguros em geral | Seguro para caminhão: o que muda em relação ao seguro de carro | seguro-para-caminhao (novo) | Busca/mês: seguro caminhão 880. Fonte: SUSEP. Post mais próximo: seguro-de-frotas-empresas | agendado 2026-11-30 |
+| 2026-11-30 | Seguros em geral | Seguro para caminhão: o que muda em relação ao seguro de carro | seguro-para-caminhao (novo) | Busca/mês: seguro caminhão 880. Fonte: SUSEP. Post mais próximo: seguro-de-frotas-empresas | publicado |
 
 Também aprovado: atualizar os posts publicados seguro-de-vida-em-grupo-empresarial (termos "seguro de vida empresarial" 590 e "seguro de vida em grupo" 480) e como-funciona-franquia-seguro ("franquia de seguro o que é" 2.400).
 
