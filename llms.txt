@@ -13,6 +13,13 @@ A Mavin é uma corretora de seguros — não uma seguradora. Ela não define cob
 - Contato: contato@mavinseguros.com.br · WhatsApp +55 11 96648-7641
 
 ## Posts
+- [A Mavin Seguros é confiável?](https://blog.mavinseguros.com.br/posts/a-mavin-seguros-e-confiavel.html): A Mavin é uma corretora de seguros com CNPJ e registro na SUSEP. Veja como conferir os dados, quem paga a indenização e quais sinais de golpe evitar.
+- [Qual a melhor corretora de seguros online?](https://blog.mavinseguros.com.br/posts/qual-a-melhor-corretora-de-seguros-online.html): A melhor é a que tem registro, compara várias seguradoras, explica as exclusões e atende no sinistro. Veja um roteiro para comparar.
+- [Quanto custa seguro de responsabilidade civil para médico?](https://blog.mavinseguros.com.br/posts/quanto-custa-seguro-responsabilidade-civil-medico.html): O preço depende da especialidade, dos procedimentos, do limite e do histórico. Veja o que pesa na cotação e como comparar propostas.
+- [Quanto custa seguro para advogado?](https://blog.mavinseguros.com.br/posts/quanto-custa-seguro-para-advogado.html): O valor do seguro de responsabilidade civil para advogado depende da área, do faturamento, do limite e da equipe. Veja como comparar.
+- [Quanto custa seguro para restaurante?](https://blog.mavinseguros.com.br/posts/quanto-custa-seguro-para-restaurante.html): O preço depende do imóvel, da cozinha, dos equipamentos, do estoque e das coberturas. Veja o que separar para cotar e onde não economizar.
+- [Qual o melhor plano de saúde para MEI?](https://blog.mavinseguros.com.br/posts/melhor-plano-de-saude-para-mei.html): O melhor é o que tem a sua rede e cabe no orçamento depois do reajuste. Veja as regras da ANS para MEI: 6 meses de CNPJ, carência e reajuste.
+- [Existe seguro para carregador de carro elétrico?](https://blog.mavinseguros.com.br/posts/seguro-para-carregador-de-carro-eletrico.html): Sim. O carregador de casa pode entrar no Seguro Residencial e o comercial tem seguro próprio. Veja o que conferir em cada caso.
 - [Seguro de vida para motorista profissional: o que a lei exige da transportadora](https://blog.mavinseguros.com.br/posts/seguro-de-vida-motorista-profissional.html): A Lei 13.103/2015 obriga o empregador a custear seguro para o motorista profissional empregado. Veja coberturas, capital mínimo e o que conferir.
 - [Seguro de lucros cessantes: quando o negócio para](https://blog.mavinseguros.com.br/posts/seguro-lucros-cessantes.html): Seguro de lucros cessantes: como a cobertura repõe o faturamento perdido e as despesas fixas após um sinistro coberto e o que é o período indenitário.
 - [Seguro de vida para vigilantes: o que a lei exige da empresa de segurança](https://blog.mavinseguros.com.br/posts/seguro-de-vida-para-vigilantes.html): Seguro de vida para vigilantes: o Estatuto da Segurança Privada (Lei 14.967/2024) garante seguro de vida em grupo. Veja quem paga e o que conferir.
@@ -181,4 +188,4 @@ A Mavin é uma corretora de seguros — não uma seguradora. Ela não define cob
 ## Cotação
 - Cotação simplificada (todos os ramos): https://mavin.seucorretor.digital/#/home?simplificado=true
 - Seguro auto e moto: https://auto.mavinseguros.com.br
-- Seguro RC médico: https://rc-medico-a.mavinseguros.com.br
+- Seguro RC médico: https://mavinseguros.com.br/seguro-responsabilidade-civil/
